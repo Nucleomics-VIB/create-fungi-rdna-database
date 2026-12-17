@@ -22,7 +22,7 @@ cmfetch Rfam.cm RF00002 > RF00002.hmm
 
 # get all fungi genomes (5232, takes time!)
 # https://www.ncbi.nlm.nih.gov/datasets/docs/v2/how-tos/genomes/large-download/
-export NCBI_API_KEY=<mykey>
+export NCBI_API_KEY="<mykey>"   # replace <mykey> with your NCBI API key
 datasets download genome taxon 4751 --reference --include genome,seq-report --excluide mag --dehydrate
 
 # decompress the archive
