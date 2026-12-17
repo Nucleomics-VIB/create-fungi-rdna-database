@@ -2,7 +2,7 @@
 
 ## Now / Next
 
-* Issue Pilot Work session runs on Nucleomics-VIB/create-fungi-rdna-database#2: another session does not continue it. Bot'Thom Code risks, 2 MEDIUM Findings (shellcheck SC1073 + SC1072) on `scripts/commands_ori.sh:25`. Fix: the NCBI key placeholder is now quoted, so the file parses. Branch `splaisan/2-bot-thom-code-risks-fix-2-real-findings`; the pull request waits for the merge OK. Check: `shellcheck -S error scripts/commands_ori.sh` exits 0.
+* Issue Pilot Work session runs on Nucleomics-VIB/create-fungi-rdna-database#2: another session does not continue it. **Done** (2026-12-17): PR #3 merged on SP's OK. Bot'Thom Code risks, 2 MEDIUM Findings (shellcheck SC1073 + SC1072) on `scripts/commands_ori.sh:25`: the NCBI key placeholder is now quoted, so the file parses. Check: `shellcheck -S error scripts/commands_ori.sh` exits 0. No steps after the merge, so no follow-up issue.
 
 ## Durable reference
 
